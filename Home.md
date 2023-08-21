@@ -1,6 +1,7 @@
 # Tutorial 1- _Criando Olá Mundo!_
  
 **Crie uma pasta no Visual Code, dentro desta pasta crie um novo arquivo "index.html" e cole o seguinte codigo:**
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -14,8 +15,6 @@
     <button type="button" onclick="ola()">Aperte</button>
 
     <p id="oi">...</p> 
-
-
     <script src="script.js"></script>
 
 </body>
