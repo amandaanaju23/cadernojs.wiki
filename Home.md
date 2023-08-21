@@ -10,8 +10,8 @@
     <title>tutorial JavaScript</title>
 </head>
 <body>
-    <h1>Tutorial JavaScript</h1>
-<h2>Exibindo Olá mundo</h2>
+    <h1> Tutorial JavaScript </h1>
+<h2> Exibindo Olá mundo </h2>
     <button type="button" onclick="ola()">Aperte</button>
 
     <p id="oi">...</p> 
