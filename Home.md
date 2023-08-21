@@ -18,9 +18,9 @@
 
 `<body>`
 
-    `Tutorial JavaScript `
+    `<H1> Tutorial JavaScript </H1> `
 
-` Exibindo Olá mundo `
+` <h2> Exibindo Olá mundo </h2>`
 
     `<button type="button" onclick="ola()">Aperte</button>`
 
