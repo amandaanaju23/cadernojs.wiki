@@ -34,11 +34,11 @@
 
 `</html>"`
 
-Crie outro arquivo com o nome "script.js" e cole o seguinte codigo:
+**Crie outro arquivo com o nome "script.js" e cole o seguinte codigo:**
 
-function ola(){
-    document.getElementById('oi').innerHTML = "Olá Mundo";
-}
+`function ola(){`
+    `document.getElementById('oi').innerHTML = "Olá Mundo";`
+`}`
 
 
 
